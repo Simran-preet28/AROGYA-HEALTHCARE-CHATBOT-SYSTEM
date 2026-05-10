@@ -1,0 +1,59 @@
+question,answer,category,severity,tip
+what is fever?,Fever is a temporary rise in body temperature. It is usually a sign that your body is fighting an infection. Rest and drink plenty of fluids.,fever,low,Drink at least 8 glasses of water daily
+how to treat fever?,Take rest and drink plenty of water. You can take paracetamol to reduce fever. If fever is above 103F consult a doctor immediately.,fever,medium,Apply a cool damp cloth on forehead
+what causes high fever?,High fever can be caused by infections bacterial or viral flu or other illnesses. Always consult a doctor if fever persists more than 2 days.,fever,high,Avoid self medication consult doctor
+what is diabetes?,Diabetes is a condition where blood sugar levels are too high. There are two types Type 1 and Type 2. It requires lifelong management.,diabetes,medium,Check blood sugar levels regularly
+how to control diabetes?,Control diabetes by eating healthy food avoiding sugar doing regular exercise and taking prescribed medicines on time.,diabetes,medium,Avoid sweets and sugary drinks
+what are symptoms of diabetes?,Common symptoms include frequent urination excessive thirst unexplained weight loss blurred vision and fatigue.,diabetes,medium,Get HbA1c test every 3 months
+what is hypertension?,Hypertension means high blood pressure. It is called silent killer because it has no obvious symptoms but can cause heart disease.,hypertension,high,Monitor BP regularly at home
+how to reduce blood pressure?,Reduce salt intake exercise regularly avoid stress limit alcohol and take medicines as prescribed by your doctor.,hypertension,high,Walk 30 minutes every day
+what causes hypertension?,Causes include stress obesity lack of exercise high salt diet smoking and family history of blood pressure.,hypertension,medium,Reduce salt in your daily diet
+what is a headache?,A headache is pain or discomfort in the head or neck area. It can be caused by stress dehydration or illness.,headache,low,Drink water and rest in quiet room
+how to treat headache?,Rest in a dark quiet room drink water and avoid screen time. Take a mild painkiller if needed.,headache,low,Reduce screen time and eye strain
+what causes migraine?,Migraine is caused by hormonal changes stress bright lights strong smells or irregular sleep patterns.,headache,medium,Keep a headache diary to find triggers
+what is a cold?,Common cold is a viral infection affecting nose and throat. Symptoms include runny nose sneezing sore throat and mild fever.,cold,low,Drink warm fluids like ginger tea
+how to cure cold?,There is no cure for cold but symptoms can be managed with rest warm fluids steam inhalation and vitamin C.,cold,low,Steam inhalation twice a day helps
+what are cold symptoms?,Symptoms include runny nose blocked nose sneezing sore throat mild fever and body ache.,cold,low,Gargle with warm salt water
+what is a cough?,Cough is a reflex action to clear the airways of mucus or irritants. It can be dry or wet.,cough,low,Drink warm honey and lemon water
+how to stop coughing?,Drink warm water with honey avoid cold drinks try steam inhalation and avoid dusty places.,cough,low,Avoid cold drinks and ice cream
+what causes chronic cough?,Chronic cough lasting more than 3 weeks can be due to asthma acid reflux infections or smoking.,cough,medium,Visit a doctor if cough lasts more than 3 weeks
+what is asthma?,Asthma is a condition where airways become narrow and swollen making it difficult to breathe. It can be triggered by allergies or pollution.,asthma,high,Keep inhaler with you always
+how to manage asthma?,Avoid triggers like dust smoke or pollen use prescribed inhalers regularly and keep your environment clean.,asthma,high,Wear a mask in dusty areas
+what are asthma symptoms?,Symptoms include shortness of breath chest tightness wheezing and frequent coughing especially at night.,asthma,high,Do not exercise in polluted areas
+what is acne?,Acne is a skin condition that occurs when hair follicles become clogged with oil and dead skin cells causing pimples.,acne,low,Wash face twice daily with mild soap
+how to treat acne?,Wash face twice daily avoid touching your face use oil free products and consult a dermatologist for severe acne.,acne,low,Avoid popping pimples as it causes scars
+what causes acne?,Acne is caused by excess oil production bacteria hormonal changes and clogged pores.,acne,low,Stay hydrated and eat less oily food
+what is eczema?,Eczema is a condition that causes itchy inflamed and red skin. It is common in children but can affect anyone.,skin,medium,Use fragrance free moisturizer daily
+how to treat skin rash?,Keep the area clean apply calamine lotion avoid scratching and consult a doctor if rash spreads or worsens.,skin,medium,Avoid harsh soaps and detergents
+what is depression?,Depression is a mental health disorder characterized by persistent sadness loss of interest and low energy affecting daily life.,mental health,medium,Talk to a trusted friend or family member
+how to deal with depression?,Seek professional help from a psychiatrist exercise regularly maintain social connections and avoid isolation.,mental health,high,Never ignore feelings of prolonged sadness
+what are signs of anxiety?,Signs include excessive worry restlessness fast heartbeat sweating difficulty concentrating and trouble sleeping.,mental health,medium,Practice deep breathing exercises daily
+how to manage stress?,Practice relaxation techniques like deep breathing meditation yoga exercise regularly and maintain work life balance.,mental health,medium,Take regular breaks during work
+what is malaria?,Malaria is a mosquito borne disease caused by a parasite. Symptoms include high fever chills sweating and body pain.,malaria,high,Use mosquito nets and repellent sprays
+what are malaria symptoms?,Symptoms include cycles of chills fever and sweating headache muscle pain and fatigue.,malaria,high,Wear full sleeve clothes in evenings
+how to prevent malaria?,Use mosquito nets apply mosquito repellent wear full sleeve clothes and avoid stagnant water near your home.,malaria,high,Remove stagnant water around your house
+what is typhoid?,Typhoid is a bacterial infection caused by contaminated food or water. It causes sustained fever stomach pain and weakness.,typhoid,high,Drink only boiled or filtered water
+what are typhoid symptoms?,Symptoms include sustained high fever headache stomach pain loss of appetite rash and weakness.,typhoid,high,Eat light easily digestible food
+how to prevent typhoid?,Drink clean boiled water eat properly cooked food wash hands before eating and get vaccinated.,typhoid,medium,Maintain good hand hygiene always
+what is cholesterol?,Cholesterol is a fatty substance in your blood. High cholesterol increases risk of heart disease and stroke.,cholesterol,high,Eat more fruits vegetables and whole grains
+how to reduce cholesterol?,Eat a heart healthy diet exercise regularly avoid smoking limit alcohol and take medicines if prescribed by doctor.,cholesterol,high,Avoid fried and processed foods
+what causes high cholesterol?,High cholesterol is caused by unhealthy diet lack of exercise obesity smoking and genetic factors.,cholesterol,medium,Get cholesterol test every year after age 35
+what is back pain?,Back pain is discomfort in the lower or upper back. It is one of the most common health complaints worldwide.,back pain,low,Maintain good posture while sitting
+how to relieve back pain?,Apply warm compress do gentle stretching exercises maintain good posture and avoid lifting heavy objects.,back pain,low,Avoid sitting in one position for long hours
+what causes lower back pain?,Common causes include poor posture muscle strain herniated disc arthritis or kidney problems.,back pain,medium,Sleep on a firm mattress
+what is insomnia?,Insomnia is a sleep disorder where you have difficulty falling or staying asleep affecting your daily functioning.,sleep,medium,Avoid screen time 1 hour before bed
+how to sleep better?,Maintain fixed sleep schedule avoid caffeine after evening limit screen time before bed and keep bedroom dark and cool.,sleep,low,Wake up at same time every day
+what causes sleeplessness?,Stress anxiety depression medications caffeine alcohol and irregular sleep schedule can all cause sleeplessness.,sleep,medium,Avoid heavy meals before bedtime
+what is obesity?,Obesity is a condition of excess body fat that increases risk of diseases like diabetes heart disease and joint problems.,obesity,medium,Replace sugary drinks with water
+how to lose weight?,Eat balanced diet with less calories increase physical activity drink more water avoid junk food and get enough sleep.,obesity,medium,Start with 20 minute daily walks
+what causes weight gain?,Weight gain is caused by eating more calories than you burn unhealthy diet sedentary lifestyle hormonal issues and medications.,obesity,low,Track your daily calorie intake
+what is food poisoning?,Food poisoning is an illness caused by eating contaminated food. Symptoms include nausea vomiting diarrhea and stomach cramps.,digestion,medium,Drink ORS to prevent dehydration
+how to treat food poisoning?,Rest drink plenty of fluids eat bland food like rice and toast and see a doctor if symptoms are severe.,digestion,medium,Avoid dairy and spicy food till recovery
+what are symptoms of food poisoning?,Symptoms include nausea vomiting diarrhea stomach cramps and sometimes fever within hours of eating bad food.,digestion,medium,Wash hands before every meal
+what is diarrhea?,Diarrhea is passing loose or watery stools three or more times a day. It can cause dehydration if not treated.,digestion,medium,Drink ORS solution regularly
+how to stop diarrhea?,Drink oral rehydration solution eat bland food avoid dairy and fatty food and consult doctor if it lasts more than 2 days.,digestion,medium,Avoid raw or undercooked food
+what causes stomach pain?,Stomach pain can be caused by gas indigestion food poisoning constipation ulcers or appendicitis.,digestion,medium,Avoid spicy and oily food
+what is vitamin D deficiency?,Vitamin D deficiency causes weak bones muscle pain fatigue and increased risk of infections. Very common in India.,nutrition,medium,Get 15 minutes of morning sunlight daily
+how to increase vitamin D?,Get morning sunlight daily eat foods like eggs fish and fortified milk and take vitamin D supplements if recommended.,nutrition,low,Include eggs and fish in your diet
+what is anemia?,Anemia is a condition where blood lacks enough healthy red blood cells causing fatigue weakness and shortness of breath.,nutrition,medium,Eat iron rich foods like spinach and lentils
+what are symptoms of anemia?,Symptoms include fatigue weakness pale skin shortness of breath dizziness cold hands and feet.,nutrition,medium,Include vitamin C to improve iron absorption

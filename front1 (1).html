@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Arogya - Stay Healthy</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: linear-gradient(to right, #e3f2fd, #ffffff);
+        }
+
+        /* Header */
+        .header {
+            background: #2e7d32;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        /* Container */
+        .container {
+            width: 60%;
+            margin: auto;
+            margin-top: 20px;
+        }
+
+        /* Image */
+        .image {
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .image img {
+            width: 100px;
+            border-radius: 50%;
+            box-shadow: 0px 0px 10px gray;
+        }
+
+        /* Chatbox */
+        #chatbox {
+            height: 400px;
+            overflow-y: auto;
+            background: white;
+            border-radius: 10px;
+            padding: 15px;
+            box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+        }
+
+        /* Messages */
+        .user, .bot {
+            margin: 10px 0;
+            display: flex;
+        }
+
+        .user {
+            justify-content: flex-end;
+        }
+
+        .bot {
+            justify-content: flex-start;
+        }
+
+        .bubble {
+            padding: 10px 14px;
+            border-radius: 12px;
+            max-width: 70%;
+            font-size: 15px;
+        }
+
+        .user .bubble {
+            background: #2196f3;
+            color: white;
+        }
+
+        .bot .bubble {
+            background: #e0e0e0;
+        }
+
+        /* Input */
+        .input-area {
+            margin-top: 15px;
+            display: flex;
+            gap: 10px;
+        }
+
+        textarea {
+            flex: 1;
+            padding: 12px;
+            font-size: 15px;
+            border-radius: 8px;
+            resize: none;
+        }
+
+        button {
+            padding: 12px 20px;
+            background: #2e7d32;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #1b5e20;
+        }
+
+        /* Quick buttons */
+        .quick {
+            margin-top: 10px;
+            text-align: center;
+        }
+
+        .quick button {
+            margin: 5px;
+            padding: 8px 12px;
+            background: #f1f1f1;
+            color: black;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="header">
+    🌿 Arogya - Stay Healthy
+</div>
+
+<div class="container">
+
+    <!-- Image -->
+    <div class="image">
+        <img src="https://cdn-icons-png.flaticon.com/512/4140/4140048.png">
+    </div>
+
+    <!-- Chatbox -->
+    <div id="chatbox">
+        <div class="bot">
+            <div class="bubble">Hello! I am your health assistant 😊</div>
+        </div>
+    </div>
+
+    <!-- Quick buttons -->
+    <div class="quick">
+        <button onclick="quickMsg('what is fever')">Fever</button>
+        <button onclick="quickMsg('what is diabetes')">Diabetes</button>
+        <button onclick="quickMsg('how to treat cough')">Cough</button>
+    </div>
+
+    <!-- Input -->
+    <div class="input-area">
+        <textarea id="userInput" rows="2" placeholder="Type your question..." onkeypress="handleKey(event)"></textarea>
+        <button onclick="send()">Send</button>
+    </div>
+
+</div>
+
+<script>
+
+function handleKey(e) {
+    if (e.key === "Enter" && !e.shiftKey) {
+        e.preventDefault();
+        send();
+    }
+}
+
+function quickMsg(text) {
+    document.getElementById("userInput").value = text;
+    send();
+}
+
+function send() {
+    let userText = document.getElementById("userInput").value;
+
+    if(userText.trim() === "") return;
+
+    let chatbox = document.getElementById("chatbox");
+
+    // User message
+    chatbox.innerHTML += `
+        <div class="user">
+            <div class="bubble">${userText}</div>
+        </div>`;
+
+    document.getElementById("userInput").value = "";
+
+    // Typing effect
+    chatbox.innerHTML += `
+        <div class="bot" id="loading">
+            <div class="bubble">Typing...</div>
+        </div>`;
+
+    fetch("/get", {
+        method: "POST",
+        body: new URLSearchParams({"msg": userText})
+    })
+    .then(response => response.json())
+    .then(data => {
+        document.getElementById("loading").remove();
+
+        chatbox.innerHTML += `
+            <div class="bot">
+                <div class="bubble">${data.response}</div>
+            </div>`;
+
+        chatbox.scrollTop = chatbox.scrollHeight;
+    });
+}
+
+</script>
+
+</body>
+</html>
